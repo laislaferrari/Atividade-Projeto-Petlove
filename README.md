@@ -18,7 +18,7 @@ Este projeto simula petshop online, gerenciando desde o cadastro de clientes e s
 --Funcionalidades e Automação Trigger de Desconto Automático.
 --Desconto no PIX Foi criada uma regra de negócio onde pagamentos via “PIX” recebem automaticamente “10% de desconto” antes de serem salvos no banco.
 -- Foi criada uma automação para diminuir item do estoque após compra;
---Trigger para garantir que o estoque não fique abaixo de zero e que aparece uma mensagem de "Produto indisponível".
+--Trigger para garantir que o estoque não fique abaixo de zero e que apareca uma mensagem de "Produto indisponível".
 
 
 --ATIVIDADE AVALIATIVA:
